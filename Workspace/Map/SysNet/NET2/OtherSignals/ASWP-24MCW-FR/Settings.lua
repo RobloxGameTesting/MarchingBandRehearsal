@@ -1,1 +1,0 @@
-return { Candella = "110CD", StrobeSync = true }

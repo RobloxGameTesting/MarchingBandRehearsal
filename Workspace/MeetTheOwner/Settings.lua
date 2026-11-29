@@ -1,1 +1,0 @@
-return { OwnerName = "minonosky", BadgeID = 3670091213295463 }
