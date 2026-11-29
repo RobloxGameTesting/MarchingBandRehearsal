@@ -1,0 +1,20 @@
+return {
+	ClickDetector = false,
+	MaxActivationDistance = 10,
+	ActionText = "Press",
+	ClickablePrompt = true,
+	["GamepadKeyCode"] = Enum.KeyCode.ButtonX,
+	HoldDuration = 0,
+	KeyboardKeyCode = Enum.KeyCode.F,
+	PromptMaxActivationDistance = 10,
+	ObjectText = "Button",
+	GroupWhitelist = { nil },
+	PeopleWhitelist = { nil },
+	OpenDuration = 3,
+	TapSoundId = "3623733749",
+	RollOffMaxDistance = 10,
+	RollOffMinDistance = 8,
+	PlaybackSpeed = 1,
+	TimePosition = 0,
+	Volume = 0.5
+}
